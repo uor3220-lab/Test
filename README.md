@@ -1,0 +1,13 @@
+telegram-payment-bot/
+│
+├── bot.py
+├── admin.py
+├── config.py
+├── database.py
+├── payments/
+│   ├── bkash.py
+│   ├── nagad.py
+│   └── binance.py
+│
+├── requirements.txt
+└── README.md
